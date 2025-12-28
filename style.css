@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #f2f7ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+
+}
+h1 {
+  font-family: "Fredoka", sans-serif;
+  font-size: 30px;
+  margin-top: 40px;
+  text-align: center;
+  color: #3f66b8;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  width: 75%;
+  height: 213px;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+  border-radius: 8px;
+  background: #e6f0ff;
+  box-shadow: rgba(79, 125, 219, 0.25);
+}
+.feet-div,
+.inch-div {
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  width: 27%;
+  height: 114px;
+  align-items: center;
+  justify-content: center;
+  background: #dce9ff;
+  box-shadow: rgba(79, 125, 219, 0.2);
+  border: #c7daff;
+  border-radius: 6px;
+}
+label {
+  color: #4f7ddb;
+  font-family: "Fredoka", sans-serif;
+  font-size: 16px;
+  /* margin-top: px; */
+  text-align: center;
+}
+.input {
+  background: #f2f7ff;
+  color: #3f66b8;
+  border: #9db9f2;
+  border-radius: 6px;
+  width: 80%;
+  height: 30px;
+  padding: 10px 15px;
+  font-family: "Fredoka", sans-serif;
+  font-size: 12px;
+  text-align: center;
+  border: 2px solid #C7DAFF;
+  outline: none;
+}
+.input::placeholder {
+  color: #7fa2e8;
+  font-family: "Fredoka", sans-serif;
+  font-size: 13px;
+  /* margin-top: px; */
+  /* text-align: center; */
+}
+/* .input:focus {
+  border-color: #9DB9F2;
+  box-shadow: 0 0 12px rgba(79, 125, 219, 0.22);
+  border: none;
+} */
+
+input:focus {
+  border-color: #7FA2E8;
+  box-shadow:
+    0 0 0 3px rgba(79, 125, 219, 0.18),
+    0 8px 18px rgba(79, 125, 219, 0.15);
+}
+
+.equal-div {
+  display: flex;
+  width: 12%;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 10px;
+  height: 32px;
+}
+button {
+  padding: 0px 15px;
+  /* align-self: end; */
+  width: 100%;
+  height: 30px;
+  background: #dce9ff;
+  border: #9db9f2;
+  box-shadow: rgba(79, 125, 219, 0.25);
+  border-radius: 6px;
+}
+button span {
+  color: #4f7ddb;
+  font-family: "Fredoka", sans-serif;
+  font-size: 26px;
+  /* margin-top: px; */
+  text-align: center;
+}
+button:hover {
+  background: #c7daff;
+  color: #3f66b8;
+  box-shadow: rgba(79, 125, 219, 0.4);
+  transform: translateY(-2px);
+}

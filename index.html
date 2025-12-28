@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>
+        Unit Converter
+    </h1>
+    <div class="container">
+       <div class="feet-div">
+         <label>Feet</label>
+         <input type="text" id="feet" class="input" placeholder="Enter feet">
+       </div>
+       <div class="equal-div">
+        <button><span>=</span></button>
+       </div>
+       <div class="inch-div">
+         <label>Inches</label>
+         <input type="text" id="inches" class="input" placeholder="Enter inches">
+       </div>
+    </div>
+    <script>
+        var feet = document.getElementById("feet");
+        var inches = document.getElementById("inches");
+        
+        feet.addEventListener("input", function(){
+            let f = this.value;
+            let i = f * 12;
+            inches.value = i;
+        });
+
+        inches.addEventListener("input", function(){
+            let i= this.value;
+            let f = i / 12;
+            if(f % 1 != 0){
+                f = f.toFixed(2);
+            }
+            feet.value = f;
+        });
+        
+    </script>
+</body>
+</html>
